@@ -1,4 +1,5 @@
 1. Open the Plugins Dialog
 
-![plugins_dialog](install_gradle_plugin_1.png)
+[[https://raw.githubusercontent.com/ObjectiveTruth/UoitDCLibraryBooking/master/readme_pictures/wiki_pictures/gradle_plugin_1.png]]
+
 
